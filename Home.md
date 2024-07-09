@@ -1,4 +1,4 @@
-# Welcome to the Wiki for the Rowan Rocketry Avionics System
+# Welcome to the Rowan Rocketry Avionics System Wiki
 
 ## Contents
 - Hardware
