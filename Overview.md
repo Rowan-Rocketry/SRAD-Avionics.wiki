@@ -4,4 +4,4 @@
 - Pressure Sensor
 - Temperature Sensor
 - USB C Interface
-- Battery Management: TP4057
+- Battery Management: MCP73831
