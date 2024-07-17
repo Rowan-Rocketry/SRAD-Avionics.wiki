@@ -1,5 +1,2 @@
 ## Philosophy
-A CAN interface is desirable, as it enables a more modular system. In the past, working with monolithic flight computers has revealed several key issues.
-
-### 1. Things Break
-The mantra, "move fast and break things" is the engineering equivalent of learning through failure and past experience. While it is a great technique, it does have the side effect of creating broken parts. Therefore, by making a more modular system, broken components can be swapped out with ease.
+The Controller Area Network (CAN) is a popular method for allowing multiple devices to interface with each other in a reliable and cost-effective manner. It is the communication protocol of choice for the automotive industry, and it is popular with FIRST robotics teams because it makes it easy to connect discrete devices in a unified system.
