@@ -1,5 +1,7 @@
 ## Philosophy
-The Controller Area Network (CAN) is a popular method for allowing multiple devices to interface with each other in a reliable and cost-effective manner. It is the communication protocol of choice for the automotive industry, and it is popular with FIRST robotics teams because it makes it easy to connect discrete devices in a unified system.
+The Controller Area Network (CAN) is a popular method for allowing multiple devices to interface with each other in a reliable and cost-effective manner. It is the communication system of choice for the automotive industry, and it is popular with FIRST robotics teams because it makes it easy to connect discrete devices in a unified system.
+
+Essentially, by implementing CAN, we are able to better meet our goals for a simplistic modular system.
 
 ## Parts Search
 ### July 16th, 2024
