@@ -3,7 +3,7 @@ The Controller Area Network (CAN) is a popular method for allowing multiple devi
 
 ## Parts Search
 ### July 16th, 2024
-Started looking at CAN transceivers. The original devices found all required a 5V input, because CAN typically operates with a 5V differential pair. This is not plausible for our use case, because all other components operate at 3.3V, and our 3.7V battery would require a voltage step-up for each CAN device. Using a 5V, 9V, or 12V battery solution would not be feasible, since we hope to charge the battery with a 5V USB cable.
+Started looking at CAN transceivers. The original devices found required a 5V input, because CAN typically operates with a 5V differential pair. This is not plausible for our use case, because all other components operate at 3.3V, and our 3.7V battery would require a voltage step-up for each CAN device. Using a 5V, 9V, or 12V battery solution would not be feasible, since we hope to charge the battery with a 5V USB cable.
 
 Fortunately, 3.3V CAN transceivers (apparently) exist! Originally, the SN65HVD23 was selected. It is manufactured by Texas Instruments, and is available [on DigiKey](## https://www.digikey.com/en/products/detail/texas-instruments/SN65HVD230DR/404367). After learning more about CAN transceivers, a schematic was put together that included this chip. It was only after finishing the schematic that I realized that the chip only supported CAN and not the newer FD CAN.
 
