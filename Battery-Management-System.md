@@ -1,4 +1,4 @@
-## Philosopy
+## Philosophy
 One goal of this project is to easily expose battery charging from outside the rocket. To accomplish this goal requires that battery charging be integrated into the avionics system.
 
 Perhaps the most elegant way to accomplish this is to implement USB C charging capabilities. This makes sense, because a USB C port will already be installed on the board for microcontroller programming and data acquisition purposes.
