@@ -21,7 +21,7 @@ One of the ESRA volunteers at Spaceport America Cup 2024 put it best, "high-powe
 
 Sure we flew on a budget under $5k last year, but we had the benefit of having flight computers in inventory from past seasons. Avionics are expensive, man. A COTS tracker will easily set you back a few hundred bucks, and tracker-less flight computers aren't particularly cheap either.
 
-Yes, building an SRAD avionics system will not be a cheap process. However, small modules are more affordable than large circuit boards. Since PCB manufacturing costs jump seven fold when one dimension becomes larger than 100mm, it is important that the individual boards are small. This pricing scheme also means that it costs the same amount (not including shipping) to seven different orders for 100mm by 100mm boards than it is to place one order for one type of 101mm by 100mm board.
+Yes, building an SRAD avionics system will not be a cheap process. However, small modules are more affordable than large circuit boards. Since PCB manufacturing costs jump seven fold when one dimension becomes larger than 100mm, it is important that the individual boards are small. This pricing scheme also means that it costs the same amount (not including shipping) to make seven different orders for 100mm by 100mm boards as it does to place one order for one type of 101mm by 100mm board.
 
 
 ## Hardware Overview
