@@ -27,7 +27,4 @@ Yes, building an SRAD avionics system will not be a cheap process. However, smal
 
 
 ## Hardware Overview
-- Microcontroller: STM32H503RBT6
-- GPS Interface: MAX-8C
-- Battery Management: MCP73831
-- 3.3V Supply: TC2185
+The modular avionics system is comprised of several circuit boards that interface with each other over controller area network (CAN) bus. While the mother board has several responsibilities, each of the daughter boards has a single responsibility. By implementing this topology, most of the fragile components (gps antenna, radio SMA connector) and 
