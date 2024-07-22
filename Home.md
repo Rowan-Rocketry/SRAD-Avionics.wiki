@@ -27,4 +27,35 @@ Yes, building an SRAD avionics system will not be a cheap process. However, smal
 
 
 ## Hardware Overview
-The modular avionics system is comprised of several circuit boards that interface with each other over controller area network (CAN) bus. While the mother board has several responsibilities, each of the daughter boards has a single responsibility. By implementing this topology, most of the fragile components (gps antenna, radio SMA connector) and 
+The modular avionics system is comprised of several circuit boards that interface with each other over controller area network (CAN) bus. While the mother board has several responsibilities, each of the daughter boards has a single responsibility. By implementing this topology, most of the fragile components (gps antenna, radio SMA connector) and parts that should be easily swapped out.
+
+Some of the boards that we plan to develop include:
+1. The Motherboard
+    - Battery
+    - USB C port for charging and data
+    - STM32H503RBT6 microcontroller
+    - Pressure sensor
+    - Accelerometer
+    - 128 MBit flash memory
+    - Terminating CAN transceiver
+2. The GPS/GNSS Board
+    - GPS transceiver
+    - GPS antenna
+    - Possibly another microcontroller for configuring the GPS transceiver
+3. LoRa Radio Board
+    - SMA connector
+    - LoRa transceiver
+    - CAN transceiver
+4. APRS Radio Board
+    - SMA connector
+    - APRS transceiver
+    - CAN transceiver
+5. Recovery Controller (Black Powder)
+    - Two pyro charge connectors (drogue and main)
+    - CAN transceiver
+    - Two pyro charge controllers (drogue and main)
+6. Recovery Controller (Compressed Air)
+    - Two valve connectors
+    - CAN transceiver
+    - Two valve controllers
+    - 12 valve valve power supply
