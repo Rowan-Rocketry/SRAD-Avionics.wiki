@@ -8,3 +8,4 @@ Based on the location of the rocket during its flight, the module triggers compr
 ### 4. Communicating 
 The valve module uses UART communication to send data to the radio module and vice-versa for computing. 
 ### 5. Circuit Description
+Will be using the 1/4 Inch NPT 2mm Orifice Nitrous Oxide Solenoid Valve – Continuous Duty – Low Cost, but will not be using it for nitrous oxide release.
