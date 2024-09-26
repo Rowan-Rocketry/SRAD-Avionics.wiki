@@ -8,4 +8,4 @@ Based on the location of the rocket during its flight, the module triggers compr
 ### 4. Communicating 
 The valve module uses UART communication to send data to the radio module and vice-versa for computing. 
 ### 5. Circuit Description
-Will be using the 1/4 Inch NPT 2mm Orifice Nitrous Oxide Solenoid Valve – Continuous Duty – Low Cost, but will not be using it for nitrous oxide release.
+Will be using the 1/4 Inch NPT 2mm Orifice Nitrous Oxide Solenoid Valve – Continuous Duty – Low Cost, but will not be using it for nitrous oxide release. It is important to note that the valve will be used for compressed air separation and operated on a different voltage level than the rest of the modules. Most of the other modules utilize a 3.3V or 3.7V power source, however, the chosen valve operated on a 20W/12V power level. To supply the necessary voltage to the valve, an additional 12V lithium-ion battery is on the valve board. The additional battery was decided to be used over a buck-boost converter, which would step up the general power (3.3V) to 12V. This was decided because of the high thermal temperatures inside of the rocket in flight. The high temperatures 
