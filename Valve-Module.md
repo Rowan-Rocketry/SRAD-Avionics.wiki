@@ -7,4 +7,4 @@ Using the data obtained by the sensors on the valve module board, values of apog
 Based on the location of the rocket during its flight, the module triggers compressed air canisters to separate the nose cone from the main frame. 
 ### 4. Communicating 
 The valve module uses UART communication to send data to the radio module and vice-versa for computing. 
-### 5. 
+### 5. Board Description
