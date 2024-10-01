@@ -13,25 +13,40 @@ Currently, the radio module (and subsequently each flight computer module) will 
 ## Hardware Overview
 
 ### 1. Microcontroller
-Part Number: STM32H503RBT6
+Part Number: STM32H503RBT6<br />
+Planned Vendor: STMicroelectronics<br />
+Manufacturer: STMicroelectronics<br />
 
 ### 2. Radio Transceiver
-Part Number: CC1200
+Part Number: CC1200<br />
+Planned Vendor: DigiKey<br />
+Manufacturer: Texas Instruments<br />
 
 ### 3. GPS Antenna
-Part Number: APAE 1590R2540AKDB1-T
+Part Number: APAE 1590R2540AKDB1-T<br />
+Planned Vendor: DigiKey<br />
+Manufacturer: Abracon LLC<br />
 
-### 4. Front End Filter
-Part Number: B39162B8813P810
+### 4. Front End Saw Filter
+Part Number: B39162B8813P810<br />
+Planned Vendor: DigiKey<br />
+Manufacturer: Qualcomm<br />
 
 ### 5. GPS Transceiver
-Part Number: MAX-8C-UBLOX
+Part Number: MAX-8C-UBLOX<br />
+Planned Vendor: DigiKey<br />
+Manufacturer: U Blox<br />
 
 ### 6. Flash Memory
-Part Number:
+Flash 128 MBIT<br />
+Part Number: W25Q128JVS<br />
+Planned Vendor: DigiKey<br />
+Manufacturer: Winbond Electronics<br />
 
 ### 7. USB-C/Power
-Part Number: USB4105-GF-A
+Part Number: USB4105-GF-A<br />
+Planned Vendor:<br />
+Manufacturer: <br />
 
 ### 8. PCB
 Purchasing from JLCPCB
