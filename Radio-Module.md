@@ -12,8 +12,27 @@ Currently, the radio module (and subsequently each flight computer module) will 
 
 ## Hardware Overview
 
-### 1. Microcontroller (STM32H503RBT6)
-### 2. Transceiver (CC1200)
-### 3. GPS Antenna (APAE 1590R2540AKDB1-T)
-### 4. Front End Filter (B39162B8813P810)
-### 5. GPS Transceiver (MAX-8C-UBLOX)
+### 1. Microcontroller
+Part Number: STM32H503RBT6
+
+### 2. Radio Transceiver
+Part Number: CC1200
+
+### 3. GPS Antenna
+Part Number: APAE 1590R2540AKDB1-T
+
+### 4. Front End Filter
+Part Number: B39162B8813P810
+
+### 5. GPS Transceiver
+Part Number: MAX-8C-UBLOX
+
+### 6. Flash Memory
+Part Number:
+
+### 7. USB-C/Power
+Part Number: USB4105-GF-A
+
+### 8. PCB
+Purchasing from JLCPCB
+
